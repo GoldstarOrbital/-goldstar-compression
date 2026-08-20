@@ -20,7 +20,7 @@ All results lossless. Byte for byte identical restoration verified.
 ## Try it
 
 Currently in private beta.  
-Contact alexmarcusgoldsmith@gmail.com for access.
+Contact alexgoldsmith@goldstarorbital.com for access.
 
 ## About
 
@@ -30,7 +30,7 @@ photonic storage, radioisotope-sustained energy-state memory, and
 integrated orbital terraforming systems.
 
 **Founder & CEO:** Alexander Marcus Goldsmith  
-**Contact:** alexmarcusgoldsmith@gmail.com  
+**Contact:** alexgoldsmith@goldstarorbital.com  
 **LinkedIn:** linkedin.com/in/alex-goldsmith-46a911302
 
 ---
